@@ -1,0 +1,3 @@
+# Git Subtrees Configuration
+# Format: directory:remote:branch
+.github/workflows:shared-githubworkflows:main
