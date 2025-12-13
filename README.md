@@ -58,7 +58,7 @@ Or use a centralized sync script if you have one:
 
 ⚠️ **DO NOT edit scripts directly in consuming repositories!**
 
-1. Make changes in this repository (`2025-shared-kamal-scripts`)
+1. Make changes in this repository (`shared-kamal-scripts`)
 2. Commit and push to `main` branch
 3. Pull updates in consuming repositories using `git subtree pull`
 
@@ -71,7 +71,7 @@ Some projects may need project-specific deployment scripts (e.g., `initial-deplo
 
 ## Notifications
 
-This repository uses Discord and Slack notifications via the shared GitHub workflows repository. The notifications workflow is included via git subtree from `2025-shared-githubworkflows`.
+This repository uses Discord and Slack notifications via the shared GitHub workflows repository. The notifications workflow is included via git subtree from `shared-github-workflows`.
 
 To set up notifications:
 1. Add the shared workflows as a subtree (see `.subtrees` file)
@@ -80,4 +80,4 @@ To set up notifications:
 
 ## License
 
-MIT - Same as other 2025 projects
+MIT
