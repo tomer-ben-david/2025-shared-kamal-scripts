@@ -35,10 +35,10 @@ From a consuming repository:
 
 ```bash
 # Add the shared repository as a remote
-git remote add shared-kamal-scripts <remote-url>
+git remote add devx-kamal-deploy <remote-url>
 
 # Add the subtree
-git subtree add --prefix scripts shared-kamal-scripts main --squash
+git subtree add --prefix scripts devx-kamal-deploy main --squash
 ```
 
 ### Updating Scripts
@@ -46,7 +46,7 @@ git subtree add --prefix scripts shared-kamal-scripts main --squash
 To pull the latest version of shared scripts:
 
 ```bash
-git subtree pull --prefix scripts shared-kamal-scripts main --squash
+git subtree pull --prefix scripts devx-kamal-deploy main --squash
 ```
 
 Or use a centralized sync script if you have one:
@@ -58,7 +58,7 @@ Or use a centralized sync script if you have one:
 
 ⚠️ **DO NOT edit scripts directly in consuming repositories!**
 
-1. Make changes in this repository (`shared-kamal-scripts`)
+1. Make changes in this repository (`devx-kamal-deploy`)
 2. Commit and push to `main` branch
 3. Pull updates in consuming repositories using `git subtree pull`
 
@@ -71,7 +71,7 @@ Some projects may need project-specific deployment scripts (e.g., `initial-deplo
 
 ## Notifications
 
-This repository uses Discord and Slack notifications via the shared GitHub workflows repository. The notifications workflow is included via git subtree from `shared-github-workflows`.
+This repository uses Discord and Slack notifications via the shared GitHub workflows repository. The notifications workflow is included via git subtree from `devx-gh-actions`.
 
 To set up notifications:
 1. Add the shared workflows as a subtree (see `.subtrees` file)
